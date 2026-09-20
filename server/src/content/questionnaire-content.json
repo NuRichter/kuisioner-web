@@ -1,0 +1,969 @@
+{
+  "meta": {
+    "title": "Kredibilitas Sumber Manusia dan Sistem Cerdas dalam Ekosistem Investasi Digital",
+    "instrumentVersion": "Versi 3 final — 20 September 2026",
+    "totalLikertStatements": 53,
+    "estimatedDurationMinutes": "11–13",
+    "researchContact": "Irma Dwi Kusuma, Program Doktor Ilmu Manajemen, Fakultas Ekonomi dan Bisnis, Universitas Pembangunan Nasional Veteran Jawa Timur"
+  },
+  "informationPage": {
+    "purpose": "Penelitian ini bertujuan memahami bagaimana calon investor menilai sumber informasi dan rekomendasi yang hadir dalam ekosistem investasi digital Bareksa, serta kaitannya dengan kepercayaan terhadap platform, persepsi risiko, dan niat investasi reksa dana.",
+    "duration": "Pengisian kuesioner ini memerlukan waktu sekitar 11 sampai 13 menit.",
+    "voluntary": "Partisipasi Anda bersifat sukarela. Anda berhak menghentikan pengisian sewaktu-waktu tanpa konsekuensi apa pun, dan jawaban yang belum diselesaikan tidak akan digunakan dalam analisis.",
+    "privacy": "Kuesioner ini tidak meminta nama, nomor telepon, alamat surel, nomor rekening, atau data akun Bareksa Anda. Jawaban disimpan pada penyimpanan digital yang dilindungi kata sandi, hanya dapat diakses oleh peneliti, dianalisis serta dilaporkan secara agregat, dan dimusnahkan paling lambat lima tahun setelah penelitian selesai.",
+    "noRightWrong": "Tidak ada jawaban benar atau salah. Pilih jawaban yang paling menggambarkan penilaian Anda berdasarkan pengalaman dan informasi yang telah Anda miliki sebelum mengisi kuesioner.",
+    "contactNote": "Pertanyaan mengenai penelitian ini dapat disampaikan kepada Irma Dwi Kusuma, Program Doktor Ilmu Manajemen, Fakultas Ekonomi dan Bisnis, Universitas Pembangunan Nasional Veteran Jawa Timur, melalui surel ________________________."
+  },
+  "consent": {
+    "id": "CONSENT",
+    "heading": "Persetujuan Berpartisipasi",
+    "statement": "Dengan memilih \"Setuju\", saya menyatakan bahwa saya telah membaca informasi di atas, berusia sekurang-kurangnya 18 tahun, dan bersedia berpartisipasi secara sukarela dalam penelitian ini.",
+    "type": "single",
+    "required": true,
+    "options": [
+      {
+        "value": "setuju",
+        "label": "Setuju dan bersedia melanjutkan"
+      },
+      {
+        "value": "tidak_setuju",
+        "label": "Tidak setuju (pengisian dihentikan)",
+        "terminates": true
+      }
+    ]
+  },
+  "sectionA": {
+    "id": "A",
+    "heading": "Bagian A. Pertanyaan Penyaring",
+    "intro": "Seluruh kriteria kelayakan pada bagian ini harus terpenuhi agar Anda dapat melanjutkan ke bagian utama kuesioner. Pengalaman investasi melalui platform lain tidak menggugurkan kelayakan Anda sebagai responden.",
+    "glossary": "finfluencer adalah figur yang menyampaikan informasi atau edukasi keuangan dan investasi melalui media digital, dan dalam penelitian ini memiliki hubungan atau asosiasi yang dapat dikenali dengan Bareksa, misalnya melalui kanal resmi Bareksa, webinar, podcast, atau konten kolaborasi. Robo advisor Bareksa adalah sistem yang menggunakan profil risiko pengguna untuk memberikan rekomendasi investasi.",
+    "eligibilityNote": "Kriteria kelayakan tahap awal: A1 sampai A8 = Ya dan A9 = Tidak. Jika salah satu kriteria tidak terpenuhi, pengisian dihentikan.",
+    "questions": [
+      {
+        "code": "A1",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah usia Anda saat ini sekurang-kurangnya 18 tahun?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A2",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah tahun lahir Anda berada pada rentang 1997 sampai 2012?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A3",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah Anda saat ini berdomisili di Indonesia?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A4",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah Anda memiliki akun Bareksa?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A5",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah Anda telah melakukan risk profiling pada Bareksa?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A6",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah Anda telah melihat rekomendasi yang diberikan oleh robo advisor Bareksa?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A7",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Sebelum mengisi kuesioner ini, apakah Anda pernah mengakses informasi resmi Bareksa mengenai cara kerja atau rekomendasi robo advisor?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A8",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah Anda pernah terpapar konten finfluencer yang memiliki hubungan atau asosiasi yang dapat dikenali dengan Bareksa?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "tidak"
+      },
+      {
+        "code": "A9",
+        "type": "single",
+        "group": "S",
+        "required": true,
+        "text": "Apakah Anda pernah melakukan transaksi investasi aktual melalui Bareksa?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya"
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak"
+          }
+        ],
+        "terminatesIf": "ya",
+        "note": "REVERSED screening logic: unlike A1–A8, A9 must equal 'Tidak' to remain eligible."
+      },
+      {
+        "code": "A10",
+        "type": "multi",
+        "group": "D+A",
+        "required": true,
+        "minSelected": 1,
+        "subheading": "Konfirmasi Basis Penilaian",
+        "text": "Kanal resmi Bareksa yang pernah Anda gunakan untuk memperoleh informasi mengenai robo advisor. Pilih sekurang-kurangnya satu, boleh lebih dari satu.",
+        "options": [
+          {
+            "value": "aplikasi_bareksa",
+            "label": "Aplikasi Bareksa"
+          },
+          {
+            "value": "situs_artikel",
+            "label": "Situs web atau artikel resmi Bareksa"
+          },
+          {
+            "value": "media_sosial",
+            "label": "Media sosial resmi Bareksa"
+          },
+          {
+            "value": "webinar_podcast",
+            "label": "Webinar, video, atau podcast resmi Bareksa"
+          },
+          {
+            "value": "lainnya",
+            "label": "Kanal resmi Bareksa lainnya",
+            "hasTextField": true
+          }
+        ]
+      },
+      {
+        "code": "A11",
+        "type": "single",
+        "group": "D+A",
+        "required": true,
+        "text": "Jika Anda pernah melihat lebih dari satu finfluencer yang memiliki hubungan atau asosiasi dengan Bareksa, pilih satu figur yang kontennya paling sering Anda lihat terkait Bareksa. Jika Anda hanya pernah melihat satu figur, gunakan figur tersebut. Apakah Anda dapat mengingat satu figur itu dengan cukup jelas untuk digunakan sebagai satu-satunya acuan ketika menjawab seluruh pertanyaan mengenai finfluencer?",
+        "options": [
+          {
+            "value": "ya",
+            "label": "Ya",
+            "hasTextField": true,
+            "textFieldLabel": "Tuliskan nama atau akun figur tersebut",
+            "textFieldRequired": true
+          },
+          {
+            "value": "tidak",
+            "label": "Tidak",
+            "terminates": true
+          }
+        ],
+        "note": "Nama atau akun yang Anda tuliskan hanya digunakan untuk memastikan kelayakan Anda sebagai responden dan menjaga agar acuan penilaian Anda tetap sama sepanjang pengisian. Nama tersebut tidak akan dilaporkan secara individual dan tidak dikaitkan dengan identitas Anda. Penilaian Anda terhadap figur tersebut dianalisis secara agregat bersama seluruh responden lain dan tidak akan digunakan untuk menilai figur mana pun secara individual.",
+        "savesReferenceAs": "selectedReference"
+      },
+      {
+        "code": "A12",
+        "type": "single",
+        "group": "D",
+        "required": true,
+        "terminating": false,
+        "text": "Kapan terakhir kali Anda melihat konten dari finfluencer yang menjadi acuan pada A11?",
+        "options": [
+          {
+            "value": "1bln",
+            "label": "Dalam 1 bulan terakhir"
+          },
+          {
+            "value": "1_3bln",
+            "label": "Lebih dari 1 sampai 3 bulan yang lalu"
+          },
+          {
+            "value": "3_6bln",
+            "label": "Lebih dari 3 sampai 6 bulan yang lalu"
+          },
+          {
+            "value": "6_12bln",
+            "label": "Lebih dari 6 sampai 12 bulan yang lalu"
+          },
+          {
+            "value": "12bln_lebih",
+            "label": "Lebih dari 12 bulan yang lalu"
+          },
+          {
+            "value": "tidak_ingat",
+            "label": "Tidak ingat pasti"
+          }
+        ],
+        "note": "A12 digunakan untuk menggambarkan waktu paparan dan sebagai dasar analisis sensitivitas pada disertasi. A12 tidak digunakan sebagai variabel moderator karena memuat kategori yang tidak dapat diurutkan. A12 bukan kriteria penghentian pengisian."
+      },
+      {
+        "code": "A13",
+        "type": "single",
+        "group": "A",
+        "required": true,
+        "terminating": false,
+        "text": "Dalam satu bulan terakhir, seberapa sering Anda melihat konten dari figur yang Anda pilih pada A11?",
+        "options": [
+          {
+            "value": "belum_pernah",
+            "label": "Belum pernah dalam satu bulan terakhir"
+          },
+          {
+            "value": "1_2kali",
+            "label": "1 sampai 2 kali"
+          },
+          {
+            "value": "3_5kali",
+            "label": "3 sampai 5 kali"
+          },
+          {
+            "value": "6_10kali",
+            "label": "6 sampai 10 kali"
+          },
+          {
+            "value": "lebih_10kali",
+            "label": "Lebih dari 10 kali"
+          }
+        ],
+        "note": "A13 adalah moderator pada Artikel 2 dan bukan kriteria penghentian pengisian."
+      }
+    ]
+  },
+  "sectionB": {
+    "id": "B",
+    "heading": "Bagian B. Karakteristik Responden",
+    "note": "B1 sampai B5 dilaporkan sebagai profil responden pada ketiga naskah dan berfungsi sebagai variabel kontrol pada kedua artikel. B6 adalah moderator pada Artikel 1.",
+    "questions": [
+      {
+        "code": "B1",
+        "type": "number",
+        "group": "D+A",
+        "required": true,
+        "text": "Tahun lahir"
+      },
+      {
+        "code": "B2",
+        "type": "text",
+        "group": "D+A",
+        "required": true,
+        "text": "Provinsi domisili"
+      },
+      {
+        "code": "B3",
+        "type": "single",
+        "group": "D+A",
+        "required": true,
+        "text": "Jenis kelamin",
+        "options": [
+          {
+            "value": "perempuan",
+            "label": "Perempuan"
+          },
+          {
+            "value": "laki_laki",
+            "label": "Laki-laki"
+          },
+          {
+            "value": "tidak_menjawab",
+            "label": "Memilih tidak menjawab"
+          }
+        ]
+      },
+      {
+        "code": "B4",
+        "type": "single",
+        "group": "D+A",
+        "required": true,
+        "text": "Pendidikan terakhir",
+        "options": [
+          {
+            "value": "sma",
+            "label": "SMA/sederajat"
+          },
+          {
+            "value": "diploma",
+            "label": "Diploma"
+          },
+          {
+            "value": "sarjana",
+            "label": "Sarjana"
+          },
+          {
+            "value": "pascasarjana",
+            "label": "Pascasarjana"
+          },
+          {
+            "value": "lainnya",
+            "label": "Lainnya",
+            "hasTextField": true
+          }
+        ]
+      },
+      {
+        "code": "B5",
+        "type": "single",
+        "group": "D+A",
+        "required": true,
+        "text": "Kegiatan utama saat ini",
+        "options": [
+          {
+            "value": "pelajar_mahasiswa",
+            "label": "Pelajar atau mahasiswa"
+          },
+          {
+            "value": "bekerja",
+            "label": "Bekerja"
+          },
+          {
+            "value": "wirausaha",
+            "label": "Wirausaha"
+          },
+          {
+            "value": "belum_bekerja",
+            "label": "Belum bekerja"
+          },
+          {
+            "value": "lainnya",
+            "label": "Lainnya",
+            "hasTextField": true
+          }
+        ]
+      },
+      {
+        "code": "B6",
+        "type": "single",
+        "group": "A",
+        "required": true,
+        "text": "Sudah berapa lama Anda berinvestasi melalui platform selain Bareksa?",
+        "options": [
+          {
+            "value": "belum_pernah",
+            "label": "Belum pernah berinvestasi melalui platform lain"
+          },
+          {
+            "value": "kurang_6bln",
+            "label": "Kurang dari 6 bulan"
+          },
+          {
+            "value": "6bln_1thn",
+            "label": "6 bulan sampai kurang dari 1 tahun"
+          },
+          {
+            "value": "1_3thn",
+            "label": "1 tahun sampai kurang dari 3 tahun"
+          },
+          {
+            "value": "3thn_lebih",
+            "label": "3 tahun atau lebih"
+          }
+        ]
+      }
+    ]
+  },
+  "likertScale": {
+    "instruction1": "Berikan penilaian terhadap setiap pernyataan dengan menggunakan skala berikut.",
+    "instruction2": "Mohon isi seluruh pernyataan dan bacalah setiap pernyataan dengan saksama sebelum menjawab.",
+    "scale": {
+      "1": "Sangat Tidak Setuju",
+      "2": "Tidak Setuju",
+      "3": "Netral",
+      "4": "Setuju",
+      "5": "Sangat Setuju"
+    }
+  },
+  "sections": {
+    "C": {
+      "title": "Bagian C. Kredibilitas Sumber Manusia (Finfluencer)",
+      "instruction": "Gunakan satu finfluencer yang telah Anda pilih pada A11 sebagai satu-satunya acuan ketika menjawab seluruh pernyataan pada bagian ini. Jangan mengganti figur acuan di tengah pengisian.",
+      "referenceLabel": "finfluencer"
+    },
+    "D": {
+      "title": "Bagian D. Kredibilitas Sumber Sistem Cerdas (Robo Advisor)",
+      "instruction": "Jawablah berdasarkan pengalaman Anda ketika berinteraksi dengan robo advisor Bareksa serta informasi resmi Bareksa mengenai sistem tersebut yang sudah pernah Anda akses sebelum mengisi kuesioner. Anda tidak perlu mencari informasi baru saat menjawab bagian ini.",
+      "referenceLabel": "robo_advisor"
+    },
+    "E": {
+      "title": "Bagian E. Kepercayaan terhadap Platform Bareksa",
+      "instruction": "Pada bagian ini, yang dinilai adalah Bareksa sebagai penyedia layanan investasi digital, bukan finfluencer maupun robo advisor sebagai sumber informasi dan rekomendasi.",
+      "referenceLabel": "platform"
+    },
+    "F": {
+      "title": "Bagian F. Niat Investasi",
+      "instruction": "Pernyataan berikut mengacu pada niat melakukan investasi reksa dana melalui Bareksa pada masa mendatang.",
+      "referenceLabel": "platform"
+    },
+    "G": {
+      "title": "Bagian G. Persepsi Risiko",
+      "instruction": "Pada bagian ini, risiko yang dinilai adalah risiko dari tindakan berinvestasi reksa dana melalui Bareksa, bukan risiko teknis penggunaan aplikasi atau platform.",
+      "referenceLabel": "platform"
+    },
+    "H": {
+      "title": "Bagian H. Penilaian Keseluruhan",
+      "instruction": "Bagian ini meminta kesan menyeluruh Anda terhadap kedua sumber yang telah dinilai pada Bagian C dan Bagian D. Jawablah berdasarkan kesan keseluruhan Anda, bukan dengan mengingat kembali jawaban Anda pada bagian sebelumnya.",
+      "referenceLabel": "mixed"
+    },
+    "I": {
+      "title": "Bagian I. Hubungan dengan Figur Acuan",
+      "instruction": "Pernyataan berikut mengacu pada figur yang Anda pilih pada A11. Gunakan figur yang sama seperti pada Bagian C.",
+      "referenceLabel": "finfluencer",
+      "note": "CORRECTION vs. earlier prompt draft: this section, in true document order, contains PSR1–PSR3, then AC3, then DIS1–DIS3 — not PSR only. DIS is NOT under Bagian J."
+    },
+    "J": {
+      "title": "Bagian J. Kepercayaan terhadap Sistem Rekomendasi",
+      "instruction": "Pada bagian ini, yang dinilai adalah robo advisor Bareksa sebagai sistem rekomendasi, bukan Bareksa sebagai penyedia layanan.",
+      "referenceLabel": "robo_advisor",
+      "note": "CORRECTION vs. earlier prompt draft: this section contains only TRA1–TRA3 (not DIS)."
+    },
+    "K": {
+      "title": "Bagian K. Pemahaman terhadap Sistem Cerdas",
+      "instruction": "Pernyataan berikut mengacu pada pemahaman Anda secara umum, tidak khusus mengenai Bareksa.",
+      "referenceLabel": "general"
+    }
+  },
+  "likertItems": [
+    {
+      "code": "FC_EXP1",
+      "section": "C",
+      "text": "Finfluencer memiliki pengetahuan yang luas mengenai investasi reksa dana.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "FC_EXP2",
+      "section": "C",
+      "text": "Finfluencer kompeten dalam memberikan informasi atau pandangan mengenai investasi reksa dana.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "FC_EXP3",
+      "section": "C",
+      "text": "Finfluencer merupakan ahli dalam bidang investasi reksa dana yang dibahasnya.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "FC_EXP4",
+      "section": "C",
+      "text": "Finfluencer memiliki pengalaman yang memadai untuk memberikan informasi atau pandangan mengenai investasi reksa dana.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "FC_TRW1",
+      "section": "C",
+      "text": "Finfluencer menyampaikan informasi investasi reksa dana secara jujur.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "FC_TRW2",
+      "section": "C",
+      "text": "Finfluencer layak dipercaya sebagai sumber informasi investasi reksa dana.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "FC_TRW3",
+      "section": "C",
+      "text": "Finfluencer menyampaikan informasi investasi reksa dana secara benar.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "FC_TRW4",
+      "section": "C",
+      "text": "Finfluencer menunjukkan kesungguhan dalam menyampaikan informasi investasi reksa dana.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_CAP1",
+      "section": "D",
+      "text": "Rekomendasi robo advisor Bareksa mencerminkan preferensi investasi reksa dana saya.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_CAP2",
+      "section": "D",
+      "text": "Rekomendasi robo advisor Bareksa sesuai dengan kebutuhan investasi reksa dana saya.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_CAP3",
+      "section": "D",
+      "text": "Rekomendasi investasi reksa dana yang diberikan robo advisor Bareksa akurat.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_CAP4",
+      "section": "D",
+      "text": "Rekomendasi investasi reksa dana yang diberikan robo advisor Bareksa secara umum tepat.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_RSP1",
+      "section": "D",
+      "text": "Menurut saya, robo advisor Bareksa memberikan penjelasan yang memadai atas rekomendasi investasi reksa dana yang diberikannya.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_RSP2",
+      "section": "D",
+      "text": "Informasi yang menjadi dasar rekomendasi robo advisor Bareksa dapat ditelusuri kembali.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_RSP3",
+      "section": "D",
+      "text": "Robo advisor Bareksa tidak menyajikan rekomendasi investasi reksa dana yang menyesatkan.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_RSP4",
+      "section": "D",
+      "text": "Menurut saya, robo advisor Bareksa cukup terbuka dalam menyampaikan kemampuan dan keterbatasannya dalam memberikan rekomendasi investasi reksa dana.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_RSP5",
+      "section": "D",
+      "text": "Robo advisor Bareksa memberikan rekomendasi produk investasi reksa dana secara netral tanpa mengutamakan produk tertentu.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_COM1",
+      "section": "E",
+      "text": "Saya meyakini Bareksa kompeten dan efektif dalam menyediakan layanan investasi reksa dana.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_COM2",
+      "section": "E",
+      "text": "Saya meyakini Bareksa mampu menjalankan perannya sebagai penyedia layanan investasi reksa dana dengan baik.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_COM3",
+      "section": "E",
+      "text": "Secara keseluruhan, saya menilai Bareksa sebagai penyedia layanan investasi reksa dana yang kapabel dan profesional.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_COM4",
+      "section": "E",
+      "text": "Saya meyakini Bareksa memiliki pengetahuan yang memadai mengenai layanan investasi reksa dana yang disediakannya.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_INT1",
+      "section": "E",
+      "text": "Saya meyakini Bareksa bertindak jujur dalam menyediakan layanan investasi reksa dana kepada saya.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_INT2",
+      "section": "E",
+      "text": "Secara keseluruhan, saya menilai Bareksa sebagai platform investasi reksa dana yang jujur.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "AC1",
+      "section": "E",
+      "text": "Untuk memastikan ketelitian pengisian, mohon pilih \"Tidak Setuju\" pada pernyataan ini.",
+      "group": "S",
+      "type": "likert",
+      "attentionCheck": true
+    },
+    {
+      "code": "TIP_INT3",
+      "section": "E",
+      "text": "Saya meyakini Bareksa akan memenuhi komitmen layanan yang diberikan kepada investor reksa dana.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_INT4",
+      "section": "E",
+      "text": "Saya meyakini Bareksa menunjukkan kesungguhan dalam memberikan layanan investasi reksa dana kepada investor.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_BEN1",
+      "section": "E",
+      "text": "Saya meyakini Bareksa akan bertindak dengan mempertimbangkan kepentingan terbaik saya sebagai calon investor reksa dana.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_BEN2",
+      "section": "E",
+      "text": "Jika saya membutuhkan bantuan terkait layanan investasi reksa dana, Bareksa akan berupaya memberikan bantuan terbaik kepada saya.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "TIP_BEN3",
+      "section": "E",
+      "text": "Saya meyakini Bareksa memperhatikan kepentingan saya sebagai calon investor reksa dana, bukan hanya kepentingan bisnisnya sendiri.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "INT1",
+      "section": "F",
+      "text": "Saya memperkirakan bahwa saya akan berinvestasi reksa dana melalui Bareksa.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "INT2",
+      "section": "F",
+      "text": "Saya ingin berinvestasi reksa dana melalui Bareksa.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "INT3",
+      "section": "F",
+      "text": "Saya berniat berinvestasi reksa dana melalui Bareksa.",
+      "group": "D+A",
+      "type": "likert"
+    },
+    {
+      "code": "PR1",
+      "section": "G",
+      "text": "Secara keseluruhan, keputusan berinvestasi reksa dana melalui Bareksa berisiko.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "PR2",
+      "section": "G",
+      "text": "Berinvestasi reksa dana melalui Bareksa mengandung risiko.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "AC2",
+      "section": "G",
+      "text": "Untuk memastikan ketelitian pengisian, mohon pilih \"Setuju\" pada pernyataan ini.",
+      "group": "S",
+      "type": "likert",
+      "attentionCheck": true
+    },
+    {
+      "code": "PR3",
+      "section": "G",
+      "text": "Berinvestasi reksa dana melalui Bareksa dapat membawa risiko yang serius bagi saya.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "PR4",
+      "section": "G",
+      "text": "Berinvestasi reksa dana melalui Bareksa menimbulkan ketidakpastian yang cukup besar bagi saya.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "PR5",
+      "section": "G",
+      "text": "Berinvestasi reksa dana melalui Bareksa membuat saya menghadapi risiko secara keseluruhan.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "FC_GLOB",
+      "section": "H",
+      "text": "Secara keseluruhan, saya menilai finfluencer tersebut sebagai sumber informasi investasi reksa dana yang kredibel.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "RAC_GLOB",
+      "section": "H",
+      "text": "Secara keseluruhan, saya menilai robo advisor Bareksa sebagai sumber rekomendasi investasi reksa dana yang kredibel.",
+      "group": "D",
+      "type": "likert"
+    },
+    {
+      "code": "PSR1",
+      "section": "I",
+      "text": "Saya merasa mengenal finfluencer tersebut seperti mengenal seorang teman.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "PSR2",
+      "section": "I",
+      "text": "Saya menantikan konten baru dari finfluencer tersebut.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "PSR3",
+      "section": "I",
+      "text": "Saya merasa finfluencer tersebut memahami situasi keuangan orang seperti saya.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "AC3",
+      "section": "I",
+      "text": "Untuk memastikan ketelitian pengisian, mohon pilih \"Sangat Tidak Setuju\" pada pernyataan ini.",
+      "group": "S",
+      "type": "likert",
+      "attentionCheck": true
+    },
+    {
+      "code": "DIS1",
+      "section": "I",
+      "text": "Finfluencer tersebut menyatakan secara terbuka ketika kontennya merupakan bagian dari kerja sama komersial.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "DIS2",
+      "section": "I",
+      "text": "Finfluencer tersebut menjelaskan kemungkinan adanya kepentingan pribadi atas produk yang dibahasnya.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "DIS3",
+      "section": "I",
+      "text": "Saya dapat membedakan dengan jelas kapan finfluencer tersebut sedang mengedukasi dan kapan sedang mempromosikan produk.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "TRA1",
+      "section": "J",
+      "text": "Saya merasa dapat mengandalkan robo advisor Bareksa ketika mempertimbangkan pilihan reksa dana.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "TRA2",
+      "section": "J",
+      "text": "Saya merasa nyaman menjadikan rekomendasi robo advisor Bareksa sebagai dasar pertimbangan investasi saya.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "TRA3",
+      "section": "J",
+      "text": "Saya meyakini robo advisor Bareksa bekerja untuk kepentingan saya sebagai pengguna.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "AIL1",
+      "section": "K",
+      "text": "Saya memahami bagaimana sistem rekomendasi berbasis kecerdasan artifisial menghasilkan sarannya.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "AIL2",
+      "section": "K",
+      "text": "Saya mengetahui bahwa hasil rekomendasi sistem kecerdasan artifisial dipengaruhi oleh data yang digunakan untuk melatihnya.",
+      "group": "A",
+      "type": "likert"
+    },
+    {
+      "code": "AIL3",
+      "section": "K",
+      "text": "Saya mampu menilai apakah suatu rekomendasi dari sistem kecerdasan artifisial masuk akal atau tidak.",
+      "group": "A",
+      "type": "likert"
+    }
+  ],
+  "attentionChecks": {
+    "AC1": {
+      "section": "E",
+      "positionAfter": "TIP_INT2",
+      "positionBefore": "TIP_INT3",
+      "correctValue": 2,
+      "correctLabel": "Tidak Setuju"
+    },
+    "AC2": {
+      "section": "G",
+      "positionAfter": "PR2",
+      "positionBefore": "PR3",
+      "correctValue": 4,
+      "correctLabel": "Setuju"
+    },
+    "AC3": {
+      "section": "I",
+      "positionAfter": "PSR3",
+      "positionBefore": "DIS1",
+      "correctValue": 1,
+      "correctLabel": "Sangat Tidak Setuju"
+    }
+  },
+  "attentionCheckRule": {
+    "failedCount_gte_2": "excluded",
+    "failedCount_eq_1": "retained_but_flagged_for_longstring_review",
+    "failedCount_eq_0": "normal"
+  },
+  "randomization": {
+    "randomizedSections": [
+      "C",
+      "D"
+    ],
+    "fixedOrderSections": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "variantA": [
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "variantB": [
+      "D",
+      "C",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K"
+    ],
+    "assignOncePerSession": true
+  },
+  "finalPage": {
+    "text": "Terima kasih atas waktu dan partisipasi Anda. Jawaban Anda sangat berarti bagi penelitian ini."
+  },
+  "objectReferenceLabels": {
+    "finfluencer": "Figur acuan Anda",
+    "robo_advisor": "Robo advisor Bareksa",
+    "platform": "Bareksa sebagai penyedia layanan"
+  }
+}

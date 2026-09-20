@@ -1,0 +1,26 @@
+{
+  "name": "kuisioner-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Instrumen riset daring: Kredibilitas Sumber Manusia dan Sistem Cerdas dalam Ekosistem Investasi Digital",
+  "scripts": {
+    "sync:content": "node scripts/sync-content.mjs",
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev": "concurrently -n client,server -c blue,green \"npm --prefix client run dev\" \"npm --prefix server run dev\"",
+    "build": "npm --prefix client run build && npm --prefix server run build",
+    "start": "npm --prefix server run start",
+    "admin:hash": "npm --prefix server run admin:hash --",
+    "verify:content": "node scripts/verify-content.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "test:ui": "node scripts/ui-test.mjs",
+    "verify": "npm run verify:content && npm run test:ui",
+    "vercel-build": "node scripts/sync-content.mjs && npm --prefix client run build",
+    "db:push": "npm --prefix server run db:push"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

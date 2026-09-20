@@ -1,0 +1,21 @@
+services:
+  kuisioner:
+    build: .
+    image: kuisioner-web:latest
+    container_name: kuisioner-web
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DATABASE_PATH: /app/data/kuisioner.sqlite
+    ports:
+      # Port host 3000 hanya diikat ke localhost. Nginx pada host yang sama
+      # meneruskan kuisioner.igsindonesia.org ke sini.
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - kuisioner-data:/app/data
+
+volumes:
+  kuisioner-data:

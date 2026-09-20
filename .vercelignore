@@ -1,0 +1,13 @@
+# Tidak ada gunanya diunggah ke build Vercel.
+Dockerfile
+docker-compose.yml
+.dockerignore
+data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+server/dist/
+server/public/
+client/dist/
+client/harness/

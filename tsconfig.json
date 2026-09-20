@@ -1,0 +1,18 @@
+{
+  "//": "Dipakai @vercel/node saat mengompilasi api/index.ts beserta seluruh graf impor dari server/src. Build lokal server tetap memakai server/tsconfig.json.",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2022"],
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "sourceMap": false
+  },
+  "include": ["api/**/*.ts", "server/src/**/*.ts", "server/src/**/*.json"],
+  "exclude": ["node_modules", "client", "server/dist"]
+}
